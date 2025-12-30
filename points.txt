@@ -1,0 +1,80 @@
+HOw nextJs work ??
+---> nextjs is edge framwork means it don't run continously 
+when request come then it run .Here any function run on-time when request come form user.
+But in pure backend -|:
+--> it is unlike of nodejs backend in working principle nodejs backend work continously 
+it doesn't wait for request like nextJS;
+
+
+NOTE:-> when we make nexjs application first we should check does db is already connected or not if connected then use it. if not 
+then first connect and then use
+// this technique used from preventing the choking of application,db? how ?
+let's db is alredy connected and we know next js is edgee framwork if anyone request when db alreadyconn
+ected then nextjs again try to connect db this will happen choking 
+to prevent from this we will always check does db is already connected or not if connected then use it. if not 
+then first connect and then use
+
+REACT : library
+NEXTJS is frameWork : what is the main difference b/w library and framwork
+rule and regulation in framework is restricted to work like this in library it is not fixed 
+
+
+1. install mongoose = "npm i mongoose"
+-> for mongoose we use schema,Document -> specific for ts
+
+2. make folder named as "lib"/ file "dbconnect.ts" -> connect DataBase
+
+3. we will use resend email  -> for verification for user by email
+ -> npm i react-email
+ -> npm i resend
+
+
+=========================== NextAuth or NextAuthJs ===============================
+
+1. nextAuth is mostly session based strategy 
+
+========================== Ai integration ============
+
+1. Ai integration in nextJS become very easy because of vercel b/c of there is no api handling 
+service provided by vercel
+
+2. for openAI
+-- install openAI == "npm i ai openai"
+package.json -- depe -> ai : "version"
+
+=================== using shadCN ================
+
+1. goto docs of shadCn/ui with nextJS
+2. init shadCn --
+3. it create src/lib/utils.ts
+4. update src/app/global.css
+
+
+=====> download "axios" for connection /request for data from backend
+
+
+NOTE:=====> debouncing tech -> it is a method used in js to
+       where request is sending repeadily for chechking a/c to 
+       conditon applied
+       e.g: we use this technique in checking unique username is availble or not
+       when user typing it's username it always check on every typing
+       does it available or not then at that time on every typeing it send request to check availability
+       of uniqueness . 
+       ----> so we can write core debouncing technique in js 
+       -----> BUt we use in-biuld debouncing technique to 
+       and use this for making provide unique username "usehook-ts"
+       ----> "npm i usehooks-ts"  -> it provide useDebounceCallback(setValue,time taken to debounce);
+       [value,setValue]=useState();
+
+
+NOTE :- when we verify code for authentication then
+we make route: .../verify/{username} 
+--> here we have to take username from backend and it is dynamic how we make it's route in
+    nextJS .b/c we know thwt here route make in app by making folder .
+    to solve this issue for taking "dynamic data" we use [dataName] e.g: [username]
+    e.g: .../veerify/[username]
+    make folder in app/verify/[usernmae]/page.tsx
+
+
+------------- Assignment --------
+ 
